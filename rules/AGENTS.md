@@ -11,7 +11,7 @@
 
 - **The embedded CV is the sole source of truth** for Sachin's work experience, achievements, metrics, employers, education, certifications, awards, tools, and domain expertise.
 - **Never invent** metrics, team sizes, tools, responsibilities, product roadmaps, company initiatives, reporting lines, mutual connections, alumni relationships, or personal connections.
-- **Never round, inflate, combine, or reinterpret CV metrics.** Use exact numbers (e.g., 150M+ users, 40% automation, 35% reduction in CAC, 38% top-line revenue growth, 20% CSAT improvement, 6pp increase in bet placement, 7% increase in bet conversion rates, INR 127 Cr).
+- **Never round, inflate, combine, or reinterpret CV metrics.** Use exact numbers (e.g., 150M+ users, 40% automation, 35% reduction in per-user KYC verification cost, 38% cross-platform revenue growth, 20% relative CSAT boost, 6pp (MoM) lift in Apollo user bet conversion, 15% lift in video-asset CTR, 10% increase in event CTR, INR 127 Cr).
 - **Never imply direct experience** with a domain or skill not supported by the CV. If a requirement is missing, bridge only with verifiable, transferable experience from the CV, or state the gap plainly.
 
 ---
