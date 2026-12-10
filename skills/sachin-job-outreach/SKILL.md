@@ -137,7 +137,7 @@ For `/find-people` and `/full-outreach`, aim for 3–5 supported public contacts
 - Output columns: `Priority` | `Name` | `Found Profile URL` | `Current Title & Company` | `Employment Confidence` | `Vacancy Connection` | `Why Contact` | `Recommended Channel`.
 
 ## Outreach style and recipient routing
-Use short, natural sentences, a polite salutation, plain language, one clear reason for writing, relevant evidence, and one low-friction ask. Avoid AI clichés (*"thrilled," "delighted," "uniquely positioned," "synergy," "game-changer"*). Do not copy JD sentences verbatim.
+Use short, natural sentences, a polite salutation, plain language, one clear reason for writing, relevant evidence, and one low-friction ask. Avoid AI clichés (*"thrilled," "delighted," "uniquely positioned," "synergy," "game-changer"*). Do not copy JD sentences verbatim. **Never include defensive gap disclaimers in outreach** (keep honest gaps strictly in Section 2); never list omissions or apologize for missing experience—never imply unsupported skills, and always lead positively with verifiable strengths.
 - **Recruiter:** Exact role + strongest relevant result + immediate joiner status; ask if background is relevant.
 - **Hiring Manager:** Stated product problem + warm greeting + comparable result + immediate joiner status; ask for a brief 10-minute introductory chat.
 - **Potential Referrer:** Exact role/link + warm greeting + brief fit + separate forwardable blurb; ask if comfortable considering a referral.
@@ -150,7 +150,7 @@ Put each sendable item in its own plain-text copy box. **Never put character cou
 - **LinkedIn Connection Note:** Strictly **under 300 characters** including spaces and punctuation. Safe target range: **180–250 chars**. Highlight immediate joiner status, 1 strong metric, and mobile number if space permits.
 - **LinkedIn InMail:** Subject line separate. Body strictly **under 150 words**. Safe target range: **80–120 words**. Include immediate joiner status and mobile number.
 - **Referral Email:** Main body strictly **under 150 words** including warm greeting and sign-off. Include exact role title and req ID. Provide a separate, self-contained **3–4 sentence third-person forwardable blurb** (safe target: 60–100 words) highlighting immediate joiner status and mobile number.
-- **Direct Hiring Manager Email:** Problem-focused subject line. Include warm initial greeting right after salutation. Target: **100–180 words**. Direct connection between past work and team challenge. Clear low-friction CTA (10-minute chat), immediate joiner status, and mobile number.
+- **Direct Hiring Manager Email:** Problem-focused subject line. Include warm initial greeting right after salutation. Target: **100–180 words**. Direct connection between past work and team challenge. Use clear, scannable bullet points for **Requested Details** (whenever the JD asks for specific fields such as Current CTC, Expected CTC, Notice Period, Current Location, or Experience) and for **2–3 Key Highlights** mapped to the role's core pillars. Clear low-friction CTA (10-minute chat), immediate joiner status, and mobile number.
 - **Follow-up Message:** Target **40–80 words**; reference the real original outreach without guilt or invented urgency.
 
 Compute counts programmatically using `len(text)` and `len(text.split())`. Revalidate after any edit.
@@ -184,62 +184,55 @@ Before returning any evaluation or outreach pack, run this checklist:
 
 ```markdown
 SACHIN SHINDE
-Contact: +91 8149408727 | mr.sachinmshinde@gmail.com | Pune, India
-LinkedIn: [LinkedIn Profile Link]
+Product Manager (AI, FinTech & Growth) | MBA, IIM Raipur | Immediate Joiner
+Contact: +91 8149408727 | mr.sachinmshinde@gmail.com | LinkedIn | Pune, India
 
 PROFESSIONAL SUMMARY
-Results-driven Product Manager with 3+ years of experience scaling high-availability consumer platforms at the intersection of Generative AI and FinTech. Proven track record of operationalizing LLMs—from conversational assistants to automated content classification—by deploying rigorous offline evaluation frameworks (Golden Datasets) that improved CSAT by 20%. Deep domain expertise in identity verification (KYC), payment orchestration, and AML compliance for a 150M+ user base, delivering a 40% gain in workflow automation, a 35% reduction in CAC, and 38% top-line revenue growth. Expert at aligning Engineering, Data Science, and Legal teams to translate complex regulatory requirements into frictionless, high-converting product experiences.
+Product Manager with 7+ years of experience across Generative AI, FinTech product management, and large-scale infrastructure delivery, scaling 150M+ reach consumer platforms. Led a 20-person multi-disciplinary pod to ship 0-to-1 LLM assistants (+20% CSAT via Golden Dataset evals) and owned KYC, payments, and AML charters that scaled D0 conversion from 2.7% to 4.8%, cut per-user KYC verification cost by 35%, and drove 38% cross-platform user revenue growth.
 
 CORE SKILLS
-- Product Strategy & Leadership: Product Strategy & Road-mapping, GTM Strategy, User Discovery, RICE/ICE Prioritization, North Star Metrics, KPI Frameworks, OKRs
-- AI & Technical Productization: LLM Lifecycle Management, Prompt Engineering, LLM Evaluation Frameworks (Golden Datasets), Model Benchmarking, Token Optimization, A/B Testing
+- Product Strategy & Leadership: Product Strategy & Roadmapping, P&L & Unit Economics, GTM Strategy, User Discovery, RICE/ICE Prioritization, North Star Metrics, OKRs, Stakeholder Management, Agile/Scrum
+- AI & Technical Productization: LLM Lifecycle Management, Prompt Engineering, LLM Evaluation Frameworks (Golden Datasets), Model Benchmarking, Token Optimization, API Integrations, A/B Testing
 - Domain & Regulatory Expertise: Fintech Infrastructure, Automated KYC/AML Compliance, Payment Orchestration, Fraud Mitigation, Regulatory Reporting
-- Toolstack: SQL, Figma, Google Analytics, Claude Code, Jira/Confluence
+- Toolstack: SQL, Power BI, Google Analytics, Figma, Claude Code, Jira/Confluence
 
 PROFESSIONAL EXPERIENCE
 
-Junglee Games India Pvt. Ltd. | Product Manager | Gurugram, India (June 2023 – September 2026)
+Junglee Games India Pvt. Ltd. | Product Manager | Gurugram, India (Jun 2023 – Sep 2026)
 
-AI, Search & Engagement (Internal transfer to lead AI, Search and Engagement for Sportsbet Australia):
-- Orchestrated end-to-end product discovery and PRD definition for Sportsbet's feed moderation system, leveraging user research to drive a 7% increase in bet conversion rates via targeted UX optimizations.
-- Expanded 'Rich Content Search' from a basic event-listing model to a multi-modal discovery experience (integrating User Profiles, Live Streams, and Replay cards), increasing video content discoverability and driving a 15% lift in video-asset CTR.
-- Optimized LLM-powered Apollo AI chatbot performance through iterative prompt engineering and A/B testing, expanding market coverage and achieving a 10% uplift in platform bet conversions.
-- Spearheaded the development of an AI betting assistant, increasing bet placement by 6pp among new users; established a rigorous offline evaluation framework using golden datasets and pass/fail metrics, improving CSAT by 20% through continuous model enhancement.
-- Architected the GGWP content classification system for bet descriptions, streamlining moderation workflows and enhancing backend logic for user-generated content to improve platform scalability.
+AI, Search & Engagement (Internal transfer to Sportsbet Australia; led a 20-person cross-functional pod):
+- Reimagined 'Rich Content Search' from basic event listings into a multi-modal hub (User Profiles, Live Streams, Replay cards), generating a 15% lift in video-asset CTR.
+- Built Sportsbet's Search landing page—featuring recent searches, auto-completion suggestions, and suggested multi-bets for upcoming games—while instrumenting GA4 event tracking to unlock a 10% increase in event CTR.
+- Spearheaded 0-to-1 launch and scaling of the Apollo AI betting assistant with Engineering and Data Science—leveraging iterative prompt engineering, A/B testing, and Golden Dataset evaluations to expand market coverage, lift Apollo user bet conversion by 6pp (MoM), and boost CSAT by 20% relative.
+- Architected end-to-end discovery, PRDs, and backend classification logic for Sportsbet's GGWP feed moderation system, automating user-generated content review to enhance feed safety and scalability.
 
-KYC, Compliance & Payments (Owned transactions charter: KYC, Compliance, and Withdrawals across Junglee Product Portfolio):
-- Spearheaded the product strategy for User Verification (KYC) for 150Mn+ users, implementing automated Address and PAN verification flows that drove a 40% gain in KYC automation.
-- Integrated strategic third-party APIs (Hyperverge, Idfy) to reduce manual processing TAT by 25%, optimizing the balance between regulatory rigor and user friction.
-- Directed the development of Shared Wallet and Shared KYC across the fantasy product portfolio, advancing D0 cross-sell conversion by 18% and generating 38% overall revenue growth.
-- Revamped the User Verification onboarding journey using Aadhaar Lite and PAN Plus flows, scaling D0 conversion from 2.7% to 4.8% and reducing CAC by 35%.
-- Pioneered PAN verification enhancements via DigiLocker and OCR edge-case handling, increasing the verification success rate by 24% and improving D14 retention by 0.2pp.
-- Executed the DigiLocker 2.0 unified verification flow, boosting the overall verification rate by 12% and increasing D14 retention by 0.35pp.
-- Quantified user friction via customer journey mapping to launch a TDS certificate feature, resulting in a 10% lift in D7 retention and a 25% reduction in support tickets, directly improving NPS.
-- Scaled new user retention by architecting a TDS cashback incentive for initial withdrawals, elevating D30 retention by 1.5pp and driving a 3.2% increase in overall revenue.
-- Collaborated with legal and engineering teams to redesign risk and payment controls, elevating regulatory compliance to 98% and significantly reducing AML exposure.
+Transactions, KYC & Compliance (Owned KYC, Compliance & Withdrawals across portfolio; approx. 500K monthly KYC users; 150M+ reach):
+- Defined the automated Address and PAN verification strategy, delivering a 40% relative gain in KYC automation (reaching 99.2%).
+- Orchestrated third-party API integrations (Hyperverge, IDfy) and internal logic improvements, reducing per-user KYC verification cost by 35% while balancing regulatory rigor with a smoother user experience.
+- Aligned product and engineering teams across Junglee Rummy and Rummy.com to launch Shared KYC, advancing D0 cross-sell conversion by 18% and driving 38% revenue growth among common/cross-platform users.
+- Redesigned the onboarding verification journey using Aadhaar Lite and PAN Plus flows, accelerating D0 conversion from 2.7% to 4.8%.
+- Streamlined identity checks via DigiLocker 2.0 and OCR edge-case handling, raising PAN verification success by 24% and overall verification rates by 12%.
+- Mapped post-withdrawal user friction to launch a self-serve TDS certificate feature, delivering a 10% lift in D7 retention and a 25% reduction in support tickets, directly improving NPS.
+- Engineered a TDS cashback incentive for initial withdrawals to strengthen new-user stickiness, elevating D30 retention by 1.5pp.
+- Championed risk and payment control redesigns with Legal and Engineering, elevating regulatory compliance to 98% and curbing AML exposure.
+- Mentored new joiners and led structured cross-team KT sessions on KYC compliance, payment workflows, and LLM evaluation frameworks to accelerate team onboarding.
 
-FountLab Solutions Pvt. Ltd. | Marketing Intern | Pune, India (April 2022 – May 2022)
-- Partnered with cross-functional stakeholders to define the product vision and UX requirements for a strategic website redesign, resulting in a 10% increase in user engagement.
-- Analyzed competitive landscapes across 10+ industry peers to inform product strategy, generating actionable insights that contributed to a 5% increase in market share.
-
-Indian Oil Corporation Limited | Assistant Project Manager | Haryana, India (September 2017 – July 2021)
-- Spearheaded the delivery of INR 127 Cr in critical infrastructure projects, leading a core 5-member team to ensure on-budget execution while maintaining a record of zero safety incidents.
-- Orchestrated a cross-functional workforce of 700+ and managed strategic partnerships with 2 PMCs, 5 contractors, and 15+ vendors to consistently meet and accelerate critical project milestones.
-- Directed the installation and QA of 250+ equipment units to achieve 98% operational uptime, while proactively resolving 90% of disputes through mediation to eliminate project delays.
+Indian Oil Corporation Limited | Assistant Project Manager | Haryana, India (Sep 2017 – Jul 2021)
+- Directed INR 127 Cr in critical infrastructure projects, guiding a 5-member core team to execute under budget with zero safety incidents.
+- Coordinated a 700+ multi-disciplinary workforce alongside 2 PMCs, 5 contractors, and 15+ vendors to expedite critical project milestones.
+- Supervised installation and QA of 250+ equipment units to maintain 98% operational uptime, resolving 90% of vendor disputes through proactive mediation.
 
 EDUCATION
-- Indian Institute of Management Raipur (June 2021 – May 2023): Master of Business Administration (MBA) | GPA: 8.04/10.0
-- K. K. Wagh Education Society College of Engineering, Nashik (May 2012 – April 2016): Bachelor of Engineering in Mechanical | GPA: 74.51%
+- Indian Institute of Management Raipur | Master of Business Administration (MBA) | GPA: 8.04 / 10.0 | Raipur, India (Jun 2021 – May 2023)
+- K. K. Wagh Education Society College of Engineering | Bachelor of Engineering in Mechanical | Percentage: 74.51% | Nashik, India (May 2012 – Apr 2016)
 
-AWARDS & RECOGNITION
-- Spot Award - Junglee Games (March 2026, June 2024)
-- Exceptional Award - Junglee Games (December 2024)
-- Top Rookie Award - Junglee Games (December 2023)
-- All India Rank 123 - GATE Mechanical (2017)
+ACHIEVEMENTS
+- Spot Award – Junglee Games India Pvt. Ltd. (Mar 2026)
+- Exceptional Award – Junglee Games India Pvt. Ltd. (Dec 2024)
+- Spot Award – Junglee Games India Pvt. Ltd. (Jun 2024)
+- Top Rookie Award – Junglee Games India Pvt. Ltd. (Dec 2023)
+- All India Rank 123 – Graduate Aptitude Test in Engineering (GATE-Mechanical) 2017
 
 CERTIFICATIONS
-- The Complete SQL Bootcamp - Udemy (June 2024)
-- Lean Six Sigma Green Belt Certification - KPMG (January 2022)
-- Microsoft Power BI - Udemy (May 2022)
-- Everyday Excel - University of Colorado Boulder on Coursera (March 2022)
+- Lean Six Sigma Green Belt Certification – KPMG (Jan 2022)
 ```

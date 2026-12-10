@@ -32,6 +32,7 @@
 - **Vary openings:** Do not begin every note or email with "I came across..."
 - **No verbatim JD copying:** Never echo the JD's phrasing back to the recipient verbatim.
 - **No overclaiming:** Do not pretend to have deep insider knowledge of the company's culture, unannounced roadmap, or internal challenges unless provided in the prompt.
+- **No defensive gap disclaimers in outreach:** Keep honest gap analysis strictly in Section 2. In outreach messages (connection notes, InMails, referral emails, blurbs, hiring manager pitches), never list omissions, apologize for missing tools/tenure, or use defensive phrasing (e.g., *"I want to be upfront that I haven't..."* or *"While my background is in X rather than Y..."*). Never imply unsupported experience; lead positively with verifiable strengths and transferable outcomes.
 
 ---
 
@@ -49,7 +50,7 @@
 - **LinkedIn Connection Request:** Strictly **under 300 characters** (including spaces, line breaks, and punctuation). Append character count outside the box.
 - **LinkedIn InMail:** Body strictly **under 150 words**. Clear, non-clickbait subject. Append word count outside the box.
 - **Referral Email:** Main body strictly **under 150 words**. Include a warm initial greeting right after the salutation. Include exact role title and req ID (if provided). Include a self-contained, 3–4 sentence third-person forwardable blurb.
-- **Direct Hiring Manager Email:** Problem-focused subject line. Include a warm initial greeting right after the salutation. Direct connection between Sachin's past work and the team's immediate challenge. Specific, low-friction next step (e.g., 10-minute introductory chat).
+- **Direct Hiring Manager Email:** Problem-focused subject line. Include a warm initial greeting right after the salutation. Direct connection between Sachin's past work and the team's immediate challenge. Use clear, scannable bullet points for any JD-requested application fields (e.g., Current/Expected CTC, Notice Period, Current Location, Experience) and for 2–3 key impact highlights aligned with the role. Specific, low-friction next step (e.g., 10-minute introductory chat).
 
 ---
 
