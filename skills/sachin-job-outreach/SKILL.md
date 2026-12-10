@@ -137,7 +137,7 @@ For `/find-people` and `/full-outreach`, aim for 3–5 supported public contacts
 - Output columns: `Priority` | `Name` | `Found Profile URL` | `Current Title & Company` | `Employment Confidence` | `Vacancy Connection` | `Why Contact` | `Recommended Channel`.
 
 ## Outreach style and recipient routing
-Use short, natural sentences, a polite salutation, plain language, one clear reason for writing, relevant evidence, and one low-friction ask. Avoid AI clichés (*"thrilled," "delighted," "uniquely positioned," "synergy," "game-changer"*). Do not copy JD sentences verbatim.
+Use short, natural sentences, a polite salutation, plain language, one clear reason for writing, relevant evidence, and one low-friction ask. Avoid AI clichés (*"thrilled," "delighted," "uniquely positioned," "synergy," "game-changer"*). Do not copy JD sentences verbatim. **Never include defensive gap disclaimers in outreach** (keep honest gaps strictly in Section 2); never list omissions or apologize for missing experience—never imply unsupported skills, and always lead positively with verifiable strengths.
 - **Recruiter:** Exact role + strongest relevant result + immediate joiner status; ask if background is relevant.
 - **Hiring Manager:** Stated product problem + warm greeting + comparable result + immediate joiner status; ask for a brief 10-minute introductory chat.
 - **Potential Referrer:** Exact role/link + warm greeting + brief fit + separate forwardable blurb; ask if comfortable considering a referral.

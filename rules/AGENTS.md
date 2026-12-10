@@ -32,6 +32,7 @@
 - **Vary openings:** Do not begin every note or email with "I came across..."
 - **No verbatim JD copying:** Never echo the JD's phrasing back to the recipient verbatim.
 - **No overclaiming:** Do not pretend to have deep insider knowledge of the company's culture, unannounced roadmap, or internal challenges unless provided in the prompt.
+- **No defensive gap disclaimers in outreach:** Keep honest gap analysis strictly in Section 2. In outreach messages (connection notes, InMails, referral emails, blurbs, hiring manager pitches), never list omissions, apologize for missing tools/tenure, or use defensive phrasing (e.g., *"I want to be upfront that I haven't..."* or *"While my background is in X rather than Y..."*). Never imply unsupported experience; lead positively with verifiable strengths and transferable outcomes.
 
 ---
 
