@@ -49,8 +49,8 @@
 - **Copy Box Cleanliness (Mandatory):** Never place the character count (`[X]/300`) or word count (`[X]/150`) inside the message code block. Always place the count **outside and directly below** the code block so the user can one-click copy the message without copying metadata.
 - **LinkedIn Connection Request:** Strictly **under 300 characters** (including spaces, line breaks, and punctuation). Append character count outside the box.
 - **LinkedIn InMail:** Body strictly **under 150 words**. Clear, non-clickbait subject. Append word count outside the box.
-- **Referral Email:** Main body strictly **under 150 words**. Include a warm initial greeting right after the salutation. Include exact role title and req ID (if provided). Include a self-contained, 3–4 sentence third-person forwardable blurb.
-- **Direct Hiring Manager Email:** Problem-focused subject line. Include a warm initial greeting right after the salutation. Direct connection between Sachin's past work and the team's immediate challenge. Use clear, scannable bullet points for any JD-requested application fields (e.g., Current/Expected CTC, Notice Period, Current Location, Experience) and for 2–3 key impact highlights aligned with the role. Specific, low-friction next step (e.g., 10-minute introductory chat).
+- **Referral Email:** Main body strictly **under 150 words**. Include a warm initial greeting right after the salutation. Include exact role title and req ID (if provided). Include a self-contained, 3–4 sentence third-person forwardable blurb (with mobile number). **Omit any ending `Best regards` / signature block** (default Gmail signature is appended automatically).
+- **Direct Hiring Manager Email:** Problem-focused subject line. Include a warm initial greeting right after the salutation. Direct connection between Sachin's past work and the team's immediate challenge. Use clear, scannable bullet points for any JD-requested application fields (e.g., Current/Expected CTC, Notice Period, Current Location, Experience) and for 2–3 key impact highlights aligned with the role. Specific, low-friction next step (e.g., 10-minute introductory chat). **Omit any ending `Best regards` / signature block** (default Gmail signature is appended automatically).
 
 ---
 
@@ -71,7 +71,7 @@
 
 ## 8. Direct Contact Details (Mobile Number)
 
-- **Mobile Number in Messages:** Always include Sachin's mobile number (**`+91 8149408727`**) in the sign-off or contact line of outreach messages (InMails, Referral Emails, Direct Hiring Manager Pitch Emails, and LinkedIn Connection Requests when space allows under the 300-char limit) so recruiters and hiring managers can reach out directly.
+- **Mobile Number in Messages (Non-Email Channels & Blurbs):** Always include Sachin's mobile number (**`+91 8149408727`**) in LinkedIn InMails, third-person referral blurbs, and LinkedIn Connection Requests (when space allows under the 300-char limit). **Do NOT add an ending `Best regards` / signature block to Email sections** (Referral Emails and Direct Hiring Manager / Application Emails), as Gmail appends Sachin's default signature automatically.
 
 ---
 
